@@ -1,0 +1,11 @@
+{
+  "name": "SwitchDeck",
+  "author": "switchdeck-team",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["performance", "overclock", "switch", "nintendo", "optimization"],
+    "description": "Performance optimizer for Steam on Nintendo Switch Lite. Overclocking, Gamescope integration, exclusive console mode, overlay resolution control.",
+    "image": "https://via.placeholder.com/256.png?text=SwitchDeck"
+  }
+}

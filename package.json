@@ -1,0 +1,29 @@
+{
+  "name": "switchdeck",
+  "version": "0.1.0",
+  "description": "Performance plugin for Steam on Nintendo Switch Lite",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "decky-frontend-lib": "^3.24.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-json": "^6.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.1.0",
+    "@types/react": "^18.2.0",
+    "rollup": "^3.29.0",
+    "rollup-plugin-import-assets": "^1.1.0",
+    "rollup-plugin-import-css": "^4.2.1",
+    "tslib": "^2.6.0",
+    "typescript": "^5.1.0"
+  }
+}

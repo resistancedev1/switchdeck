@@ -1,0 +1,6 @@
+node_modules/
+# dist/ — included: pre-built frontend so plugin works without npm
+*.pyc
+__pycache__/
+*.egg-info/
+.claude/
